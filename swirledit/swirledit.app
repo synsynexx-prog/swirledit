@@ -1,0 +1,9 @@
+name=SwirlEdit
+exec=/system/apps/swirledit/swirledit.elf
+icon=swirledit
+category=Development Office
+opens=.txt .md .c .h .cpp .hpp .json .cfg .conf .ini .log .sh .py .lua .csv .xml .swirl .css .js .ts .toml .yml .yaml .bat .asm .s .mk .rc .theme .html .htm .java .go .rs
+roles=editor
+prio=9
+kind=8
+fav=1
